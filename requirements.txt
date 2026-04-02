@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+pandas
+st-gsheets-connection
+plotly
+gspread
+google-auth
