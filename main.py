@@ -25,10 +25,7 @@ TELEGRAM_TOKEN = "8775598249:AAG2R-hD0JiCx5bUXjnUCqpO7y921V0bkQM"
 CHAT_ID = "7288761619"
 SPREADSHEET_ID = "1yWmof9TQpgsO7i0GSbi_JY7jFLfU4AHv6aXQU_h5S_A" 
 API_KEYS = [
-    "AIzaSyCPO5OeuJyU5Xw2jMWksG_tMJVCPlgrYoI", 
-    "AIzaSyABgN-KAYsx6qAk61XTJ5ZgoRR2UqXpITY", 
-    "AIzaSyAddg7K0vp2N__jM6P5tXqplxEruyAlRpc", 
-    "AIzaSyC0wABr8vx4TrI1dvgUtzcIZ0NSfd3hThE"
+  
 ]
 
 # ==========================================================
